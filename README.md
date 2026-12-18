@@ -6,7 +6,7 @@
 |------|------:|------|
 | `words-5.txt` / `words-5.json` | 25 993 | all valid 5-letter word forms (lowercase, Cyrillic only) |
 | `words-6.txt` / `words-6.json` | 65 154 | all valid 6-letter word forms |
-| `krokodyl-words.txt` / `.json` | 417 | curated nouns for charades / «Крокодил» (`easy` for kids, `hard` for adults); hand-picked, **CC0** |
+| `krokodyl-words.txt` / `.json` | 484 | curated nouns for charades / «Крокодил» (`easy` for kids, `hard` for adults); hand-picked, **CC0** |
 
 - Source: Hunspell dictionary **uk_UA** (LibreOffice dictionaries / spell-uk project), expanded with its suffix rules.
 - Only lowercase words (no proper names, no abbreviations), letters `а–я, є, і, ї, ґ`, no apostrophe and no hyphen.
